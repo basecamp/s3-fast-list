@@ -28,3 +28,6 @@ Dockerfile
 **/*.md
 CONTRIBUTING.md
 CODE_OF_CONDUCT.md
+
+# Agent session state — worktrees under .claude/ are whole extra checkouts of this repo
+.claude
